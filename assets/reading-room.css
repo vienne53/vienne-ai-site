@@ -1,0 +1,51 @@
+/* Island Studio — shared reading-room theme. Existing lesson layouts and scripts remain intact. */
+:root{--island-paper:#fbfaf5;--island-ink:#183e58;--island-muted:#536e79;--island-rule:#cbd6d5;--island-blue:#2b5f77;--island-mist:#e8eff0;--island-serifs:Georgia,"Noto Serif SC","Songti SC",serif}
+body.island-notes,body.island-course-hub,body.island-course-doc{color:var(--island-ink);background:#e6ecec url("library.webp") center 30%/cover fixed no-repeat}
+body.island-notes::before,body.island-course-hub::before,body.island-course-doc::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(105deg,rgba(226,235,236,.80),rgba(236,241,241,.64));pointer-events:none}
+body.island-notes nav.fixed{background:rgba(251,250,245,.96)!important;color:var(--island-ink)!important;border-color:var(--island-rule)!important;box-shadow:0 3px 18px #183e5810}
+body.island-notes nav a:first-child span{font-family:var(--island-serifs);font-size:21px;font-weight:500;letter-spacing:-.3px}
+body.island-notes nav .bg-gradient-to-br{background:#183e58!important;border:1px solid #41667e;color:white!important;font-family:Georgia,serif;font-style:italic}
+body.island-notes main{padding:28px 36px 36px;background:rgba(251,250,245,.98);border:1px solid var(--island-rule);border-radius:3px;box-shadow:0 18px 42px #183e5814}
+body.island-notes #hero{background:linear-gradient(90deg,rgba(13,40,56,.83),rgba(16,54,66,.25)),url("library.webp") center 44%/cover;border-radius:2px;padding:26px 25px;min-height:230px;display:flex;flex-direction:column;justify-content:center}
+body.island-notes #hero h1{font-family:var(--island-serifs);font-weight:400;font-size:clamp(30px,4vw,52px);line-height:1.2;background:none!important;color:white!important;-webkit-text-fill-color:white}
+body.island-notes #hero p{color:#f1f6f7!important}
+body.island-notes #hero p:first-child{letter-spacing:.15em}
+body.island-notes aside>div{background:rgba(250,250,246,.92);padding:20px 12px;border-color:#c3cfce!important;border-radius:2px}
+body.island-notes .toc-link.active{color:#244c63!important;border-left-color:#244c63!important;background:#dae7ea!important}
+body.island-notes [class*="text-gray-"],body.island-notes [class*="text-slate-"]{color:var(--island-muted)!important}
+body.island-notes [class*="text-cyan-"],body.island-notes [class*="text-purple-"],body.island-notes [class*="text-pink-"],body.island-notes [class*="text-blue-"]{color:var(--island-blue)!important}
+body.island-notes [class*="text-green-"]{color:#356548!important}
+body.island-notes h2,body.island-notes h3,body.island-notes h4{color:var(--island-ink)!important;font-family:var(--island-serifs);font-weight:550}
+body.island-notes h2{font-size:27px!important}
+body.island-notes [class*="border-white"],body.island-notes [class*="border-cyan-"],body.island-notes [class*="border-purple-"],body.island-notes [class*="border-pink-"],body.island-notes [class*="border-blue-"]{border-color:var(--island-rule)!important}
+body.island-notes main ol>li,body.island-notes main article{background:#fffef9!important;border:1px solid #d8dedb!important;border-radius:2px!important;box-shadow:0 3px 10px #183e5807}
+body.island-notes main ol>li:hover,body.island-notes main article:hover{border-color:#91aab2!important}
+body.island-notes a[data-i18n="link.slides"]{background:#214d65!important;color:#fff!important;border-radius:2px}
+body.island-notes a[data-i18n="link.scroll"]{background:#eaf1f1!important;color:var(--island-ink)!important;border:1px solid #c5d2d4!important;border-radius:2px}
+body.island-notes a[data-i18n="link.slides"]:hover,body.island-notes a[data-i18n="link.scroll"]:hover{filter:brightness(.94)}
+body.island-notes [class*="bg-cyan-500/20"]{background:#d7e6e9!important;color:#23475e!important}
+body.island-notes .island-anchor{display:block;scroll-margin-top:96px}
+body.island-course-hub,body.island-course-doc,body.island-course-slide{--bg:var(--island-paper);--text:#253c48;--muted:var(--island-muted);--accent:var(--island-blue);--accent2:var(--island-ink);--hi:#875c34;--border:var(--island-rule);--chip:#e9f0ef;color:var(--text)}
+body.island-course-hub .wrap{background:rgba(251,250,245,.98);border:1px solid var(--island-rule);border-radius:3px;margin:30px auto;padding:35px 38px;box-shadow:0 18px 50px #183e5817}
+body.island-course-hub h1{color:var(--island-ink);font-family:var(--island-serifs);font-weight:400;font-size:clamp(28px,4vw,46px);line-height:1.3}
+body.island-course-hub .path,body.island-course-hub .note{background:#e5eef0;border-color:#406b80;color:#345567}
+body.island-course-hub .card{background:#fffef9;border-color:var(--island-rule);border-radius:2px;box-shadow:0 4px 20px #183e5809}
+body.island-course-hub .card h2{font-family:var(--island-serifs);color:var(--island-ink)}
+body.island-course-hub .a-present{background:#234d64;border-radius:2px}
+body.island-course-hub .a-scroll{background:#e4edee;color:var(--island-ink);border-color:#c4d2d3;border-radius:2px}
+body.island-course-hub .back{color:var(--island-blue)}
+body.island-course-doc .topbar{background:rgba(251,250,245,.96);border-color:var(--island-rule);box-shadow:0 2px 12px #183e5810}
+body.island-course-doc .topbar h1{font-family:var(--island-serifs);font-weight:500}
+body.island-course-doc .page{border:1px solid var(--island-rule);border-radius:2px;box-shadow:0 10px 28px #183e5814}
+body.island-course-doc .page-title,body.island-course-doc h2{font-family:var(--island-serifs);font-weight:550;border-bottom-color:#d4dfdf}
+body.island-course-doc .topbar a,body.island-course-doc .tag{border-radius:2px;border-color:#bbccce}
+body.island-course-doc th,body.island-course-slide th{background:#e3edee}
+body.island-course-slide{background:#183e58!important}
+body.island-course-slide .slide{background:var(--island-paper)}
+body.island-course-slide h1,body.island-course-slide h2{font-family:var(--island-serifs);font-weight:600}
+body.island-course-slide .chapter-tag{background:#e4edee;color:#234d64;border-color:#b5c8cb;border-radius:2px}
+body.island-course-slide #hud{background:rgba(19,48,65,.97)}body.island-course-slide #progress-bar{background:#9cbec8}
+@media(max-width:760px){body.island-notes main{padding:17px 15px}body.island-notes #hero{padding:22px 18px;min-height:200px}body.island-course-hub .wrap{padding:20px 15px;margin:12px}body.island-course-doc .page{border-radius:0}}
+@media print{body.island-notes,body.island-course-hub,body.island-course-doc,body.island-course-slide{background:white!important}body.island-notes::before,body.island-course-hub::before,body.island-course-doc::before{display:none}}
+body.island-course-doc .page a{color:var(--island-blue);text-underline-offset:3px}
+body.island-course-doc .roadmap{background:#f3f5f1;border-color:var(--island-rule)}
